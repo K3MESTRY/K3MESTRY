@@ -3,7 +3,7 @@
 
 ## Objective
 
-I am a highly motivated and analytical IT professional with a strong interest in cybersecurity and a passion for investigating complex issues. I thrive whilst working with highly detailed information, identifying potential vulnerabilities and developing effective solutions that will leave a positive impact on the people and organisations I work with. My naturally curious nature is a drive I use to continually develop and improve my technical skills by learning new technologies, which helps me to stay informed about the constantly changing landscape of cybersecurity. specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
+I am a highly motivated and analytical IT professional with a strong interest in cybersecurity and a passion for investigating complex issues. I thrive whilst working with highly detailed information, identifying potential vulnerabilities and developing effective solutions that will leave a positive impact on the people and organisations I work with. My naturally curious nature is a drive I use to continually develop and improve my technical skills by learning new technologies, which helps me to stay informed about the constantly changing landscape of cybersecurity. specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst then move into red team operations.
 
 On this landing page you'll find links to practical labs I've used to gain experience in using popular red team tools within kali linux.
 
