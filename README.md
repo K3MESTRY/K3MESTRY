@@ -7,7 +7,7 @@ I am a highly motivated and analytical IT professional with a strong interest in
 
 On this landing page you'll find links to practical labs I've used to gain experience in using popular red team tools within kali linux.
 
-## Skills
+## Skills and labs
 
 
 | Skill                                         | Associated Project         |
@@ -15,6 +15,14 @@ On this landing page you'll find links to practical labs I've used to gain exper
 | Kerberoasting and hash passing         | <a href="https://github.com/K3MESTRY/Security-Portfolio/blob/main/Writeups/Soupdecode/Soupedecode%2001%20424ad43863dc807eaee8cb6ec5ed5d9e.md">THM Soupdecode</a>|
 | WebApp exploitation                    | <a href="https://github.com/K3MESTRY/Security-Portfolio/blob/main/Writeups/Speedchat/THM%20Speedchat%20424ad43863dc80308846cae35a3c62d6.md">THM Speedchat</a>|
 
+
+## Projects
+
+
+|     Virtual Lab Setup                         | Associated Project         |
+|-----------------------------------------------|----------------------------|
+| DC-01        | <a href="">Hyper-V and DC-01 Setupe</a>|
+| DC-02                    | <a href="">DC-02 and replication</a>|
 
 <!--## Tools
 [Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
@@ -49,6 +57,6 @@ On this landing page you'll find links to practical labs I've used to gain exper
 <img src="https://img.shields.io/badge/-CCD-000080?&style=for-the-badge&logoColor=white" />
 </div>
 
-## Projects
+
 - Detection Lab
 - SOC Automation Project --!>
