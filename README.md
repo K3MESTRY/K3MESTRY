@@ -21,7 +21,7 @@ On this landing page you'll find links to practical labs I've used to gain exper
 
 |     Virtual Lab Setup                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| DC-01        | <a href="">Hyper-V and DC-01 Setupe</a>|
+| DC-01        | <a href="https://github.com/K3MESTRY/Security-Portfolio/blob/main/Writeups/DC-01%20Setup/Windows%20Domain%20setup%2042fad43863dc802e8cdbc60760b2b6a8.md">Hyper-V and DC-01 Setup</a>|
 | DC-02                    | <a href="">DC-02 and replication</a>|
 
 <!--## Tools
