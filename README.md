@@ -28,7 +28,7 @@ On this landing page you'll find links to practical labs I've used to gain exper
 
 ## Technical Reflections
 
-| AI Security & Governance |  <a href="">AI as a tool, not a replacement</a>|
+| AI Security & Governance |  <a href="https://github.com/K3MESTRY/Security-Portfolio/blob/main/AI_as_a_Tool_Not_a_Replacement_Portfolio_Reflection.txt">AI as a tool, not a replacement</a>|
 <!--## Tools
 [Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
 
