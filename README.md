@@ -25,6 +25,10 @@ On this landing page you'll find links to practical labs I've used to gain exper
 | DC-01        | <a href="https://github.com/K3MESTRY/Security-Portfolio/blob/main/Writeups/DC-01%20Setup/Windows%20Domain%20setup%2042fad43863dc802e8cdbc60760b2b6a8.md">Hyper-V and DC-01 Setup</a>|
 | DC-02                    | <a href="">DC-02 and replication</a>|
 
+
+## Technical Reflections
+
+| AI Security & Governance |  <a href="">AI as a tool, not a replacement</a>|
 <!--## Tools
 [Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
 
